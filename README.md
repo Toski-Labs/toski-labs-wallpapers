@@ -15,6 +15,9 @@ ou na [última release](https://github.com/Toski-Labs/toski-labs-wallpapers/rele
 | Linha | ✓ | ✓ |
 | Halloween | ✓ | ✓ |
 | Lick or Treat | ✓ | ✓ |
+| Natal | ✓ | ✓ |
+| Ho Ho Woof | ✓ | ✓ |
+| Árvore | ✓ | ✓ |
 
 ## Tamanhos e pastas
 
